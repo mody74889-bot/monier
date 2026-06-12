@@ -1,0 +1,9 @@
+flutter_native_splash:
+  color: "#17110c"
+  image: assets/images/onboarding_king.jpg
+  android_gravity: fill
+  ios_content_mode: scaleAspectFill
+  fullscreen: true
+
+  android_12:
+    color: "#17110c"

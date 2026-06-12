@@ -1,0 +1,13 @@
+flutter_launcher_icons:
+  image_path: "assets/images/icon.jpg"
+  android:
+    generate: true
+    image_path: "assets/images/icon.jpg"
+    adaptive_icon_background: "#ffffff"
+    adaptive_icon_foreground: "assets/images/onboarding_king.jpg"
+    min_sdk_android: 21
+
+  ios:
+    generate: true
+    image_path: "assets/images/icon.jpg"
+
